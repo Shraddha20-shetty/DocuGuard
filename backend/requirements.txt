@@ -1,0 +1,34 @@
+
+# ------------------------------
+# Backend Framework
+# ------------------------------
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# ------------------------------
+# Database
+# ------------------------------
+sqlalchemy
+psycopg[binary]
+alembic
+
+# ------------------------------
+# Document Processing
+# ------------------------------
+pymupdf
+python-docx
+python-multipart
+
+# ------------------------------
+# Data Processing
+# ------------------------------
+pandas
+numpy
+
+# ------------------------------
+# Testing
+# ------------------------------
+pytest
+httpx
